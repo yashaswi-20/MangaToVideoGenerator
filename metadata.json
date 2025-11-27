@@ -1,0 +1,5 @@
+{
+  "name": "final with english audio",
+  "description": "Transform static manga pages into fully voiced, animated motion videos using Gemini 2.5 Vision and TTS models.",
+  "requestFramePermissions": []
+}
